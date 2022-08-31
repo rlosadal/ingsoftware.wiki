@@ -1,1 +1,5 @@
-Welcome to the ingsoftware wiki!
+Documentacion general
+
+contratos
+Actas de inicio
+Cronogramas y diseños
