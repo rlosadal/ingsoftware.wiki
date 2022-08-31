@@ -1,8 +1,8 @@
 ### Documentacion general
 
-## contratos,
-## Actas de inicio,
-## Cronogramas y diseños,
+contratos,
+Actas de inicio,
+Cronogramas y diseños,
 
 Al usar spring boot, se pueden garantizar plenos desarrollos de interface web con MVC
 
