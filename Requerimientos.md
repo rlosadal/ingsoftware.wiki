@@ -80,19 +80,18 @@ td
 
 </head>
 
-<body link=blue vlink=purple>
 <meta charset=utf-8>
+
+<body link=blue vlink=purple>
 
 
 
 Código | Descripción | Usuario | Desarrollador
 -- | -- | -- | --
-RQ01 | 1. Administrar toda la información que se requiera para   poder realizar el proceso de solicitud. Cuando  se habla de administrar se habla de (crear,   modificar, consultar y eliminar). | Adrian Lozano | Andres Losada
-RQ02 | 2.   Realizar el proceso desde cuando el usuario realiza una solicitud, hasta   cuando le dan una solución al    problema. | Adrian Lozano | Andres Losada
-RQ03 | 3.   Realizar las consultas basicas como tiempos | Adrian Lozano | Andres Losada
-RQ04 | 4.   Debe contemplar perfiles de usuario para la aplicación. | Adrian Lozano | Andres Losada
-RQ05 | 5.   Debe aplicar el concepto de multilenguaje en la aplicación. | Adrian Lozano | Andres Losada
-RQ06 | 6.   El proyecto debe ser una aplicación web, con arquitectura cliente servidor,   utilizando el patrón de  diseño MVC y   el Framework de Spring, manejador de base de datos POSTGRESQL. | Adrian Lozano | Andres Losada
+RQ01 | La aplicación debe tener autenticacion de usuario y   contraseña correspondiente, el cual mostrara el perfil  del funcionario, asi mismo, al ingresar   solo podra ver lo que se asigne en el perfil internamente. | Adrian Lozano | Andres Losada
+RQ02 | General   roles los cuales deben ser de la siguiente manera:      administrador de soporte: control general, podra visualizar las solicitudes   que se realicen por los usuarios, asi mismo, los casos asignados a los   funcionarios de soporte que el debera asignar, tiempos de apertura y cierre   de casos.     usuario estandar: podra ingresar autenticandose y registrar su   inconveniente que requiere soporte tecnico, debera ingresar el serial de su   equipo, seleccionar el problema que tiene (software o hardware) y la   descripcion del problema.     usuario soporte: el usuario de soporte debe autenticarse y poder revisar   los casos que estan asignados a el, debe generar la aceptacion y cuando   termine el servicio finalizarlo. | Adrian Lozano | Andres Losada
+RQ03 | la   aplicación debe contener un modulo que pueda generar un reporte visual web de   tiempos que tardan en solucionar las solicitudes de los usuarios, que area es   la que mas solicita soporte y cual es el inconveniente que mas se   presenta. | Adrian Lozano | Andres Losada
+RQ04 | la   aplicacion debe ser web ya que los usuarios solo podran usar exploradores   web. | Adrian Lozano | Andres Losada
 
 
 
