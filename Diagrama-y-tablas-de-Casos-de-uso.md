@@ -516,7 +516,7 @@ E.1 | El sistema informara   el bloqueo en pantalla
 E.2 | El administrador   deberá resetear las credenciales
 Comentarios | El numero de ingresos incorrectos de credenciales es de cinco intentos
   |   |   |  
-  |   |   |  
+
 CU-02 | DEFINIR ROLES
 Versión | 1.0   (22(09/2022)
 Dependencia | AUTENTICACION
@@ -537,6 +537,7 @@ E.2 | El administrador   deberá resetear las credenciales
 5 | E.1 | Los usuarios   creados por administrador no podrán eliminarse ni modificarse, salvo que lo   haga algún administrador.
 Comentarios | Solo el administrador podrá hacer modificaciones sobre usuario creados.
   |   |   |  
+
 CU-03 | COLABORAR
 Versión | 1.0   (22(09/2022)
 Dependencia | Cualquier   etapa
@@ -555,7 +556,7 @@ E.1 | Solicitudes que se   encuentren contenidas en el desarrollo
 E.2 | no se brindara   soporte cuando existan inconvenientes de factor humano.
 Comentarios | Sin notas adicionales
   |   |   |  
-  |   |   |  
+
 CU-04 | GENERAR   REPORTES
 Versión | 1.0   (22(09/2022)
 Dependencia | Finalización   de soporte
@@ -574,7 +575,7 @@ E.1 | Reporteria con   fechas en que existan solicitudes
 E.2 | Las consultas con un   rango mas amplio solicitara confirmación.
 Comentarios | Sin notas adicionales
   |   |   |  
-  |   |   |  
+ 
 CU-05 | ASIGNAR CASOS   DE SOPORTE
 Versión | 1.0   (22(09/2022)
 Dependencia | Asignar roles
@@ -593,9 +594,9 @@ E.1 | Solo se puede   asignar un caso de soporte a un funcionario
 E.2 | Las solicitudes se   van encolando
 Comentarios | Sin notas adicionales
   |   |   |  
-  |   |   |  
+
 CU-06 | REALIZAR   SOPORTE
-Version | 1.0   (22(09/2022)
+Versión | 1.0   (22(09/2022)
 Dependencia | Debe existir   casos asignados al funcionario de soporte
 Precondición | Se debe asignar el caso a un funcionario con rol de soporte
 Descripción | El funcionario con rol de soporte debe   dirigirse al puesto del solicitante, ya que se debe verificar la forma en que   se solucionara el inconveniente
@@ -613,8 +614,7 @@ E.1 | Debe ser congruente   la solicitud
 E.2 | Debe existir un   problema que afecte el desempeño laboral
 Comentarios | Sin notas adicionales
   |   |   |  
-  |   |   |  
-  |   |   |  
+
 CU-06 | SATISFACCION   DE SOPORTE
 Versión | 1.0   (22(09/2022)
 Dependencia | Se debe haber   dado solución al inconveniente
