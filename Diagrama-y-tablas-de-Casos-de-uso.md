@@ -634,7 +634,7 @@ E.1 | Si es de factor   humano se debe hacer el comentario
 E.2 | Dependiendo del tipo   de solicitud puede existir variación de tiempos
 Comentarios | Sin notas adicionales
   |   |   |  
-  |   |   |  
+
 
 
 
