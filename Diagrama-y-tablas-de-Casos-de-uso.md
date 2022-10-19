@@ -515,8 +515,8 @@ Excepciones | Paso | Accion
 E.1 | El sistema informara   el bloqueo en pantalla
 E.2 | El administrador   debera resetear las credenciales
 Comentarios | El numero de ingresos incorrectos de credenciales es de cinco intentos
-
- 
+  |   |   |  
+  |   |   |  
 CU-02 | DEFINIR ROLES
 Version | 1.0   (22(09/2022)
 Dependencia | AUTENTICACION
