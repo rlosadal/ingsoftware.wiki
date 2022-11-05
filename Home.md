@@ -1,3 +1,7 @@
+Rodrigo Andres Losada
+Estudiante de ing. de sistemas
+rlosadal@ucentral.edu.co
+
 App de soporte para brindar facilidad en la solución de inconvenientes técnicos.
 
 Problematica
