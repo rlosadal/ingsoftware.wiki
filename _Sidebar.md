@@ -1,6 +1,5 @@
 ##### Planeación
 * [Contrato](contrato_aplicacion) 
-* [Acta_de_inicio](acta inicio) 
 * [Cronograma](Cronograma) 
 ----
 ##### Análisis
