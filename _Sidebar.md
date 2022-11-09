@@ -14,11 +14,11 @@
 * [Diagrama Entidad-Relacion](Diagrama_entidad_relacion)
 ----
 ##### Construcción
-* Firma de contrato
+* Ajustar
 ----
 ##### Pruebas
-* Firma de contrato
+* Ajustar
 ----
 ##### Implantación
-* Firma de contrato
+* Ajustar
 ----
