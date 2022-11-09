@@ -1,12 +1,14 @@
 ##### Planeación
 * [Contrato](contrato_aplicacion) 
-* [Cronograma](Cronograma)
 * [Acta de inicio](acta_inicio)
+* [Cronograma](Cronograma)
+
 ----
 ##### Análisis
-* [Listado Casos Uso](lista_casos_uso)
 * [Requerimientos](requerimientos)
 * [Diagrama Casos de uso](Diagrama_casos_de_uso)
+* [Listado Casos Uso](lista_casos_uso)
+
 ----
 ##### Diseño
 * [Diagrama Entidad-Relacion](Diagrama_entidad_relacion)
