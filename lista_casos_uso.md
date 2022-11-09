@@ -6,4 +6,4 @@
 | [CU04](CU04-Generar_reportes) | Generar Reportes.  | <ul><li>[x] Alta</li><li>[ ] Media</li><li>[ ] Baja</li></ul>|
 | [CU05](CU05-Asignar_casos_de_soporte) | Asignar Caso de soporte.  | <ul><li>[x] Alta</li><li>[ ] Media</li><li>[ ] Baja</li></ul>|
 | [CU06](CU06-Realizar_soporte) | Realizar Soporte.  | <ul><li>[x] Alta</li><li>[ ] Media</li><li>[ ] Baja</li></ul>|
-| [CU07](CU07-Satisfaccion_de_soporte) | Satisfacción de soporte.  | <ul><li>[x] Alta</li><li>[ ] Media</li><li>[ ] Baja</li></ul>|
+| [CU07](CU07-Satisfacción_de_soporte) | Satisfacción de soporte.  | <ul><li>[x] Alta</li><li>[ ] Media</li><li>[ ] Baja</li></ul>|
