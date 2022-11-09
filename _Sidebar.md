@@ -3,7 +3,6 @@
 * [Cronograma](Cronograma) 
 ----
 ##### Análisis
-* Firma de contrato
 * [Listado Casos Uso](lista_casos_uso)
 ----
 ##### Diseño
