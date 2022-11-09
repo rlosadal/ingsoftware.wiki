@@ -9,7 +9,7 @@
 * [Diagrama Casos de uso](Diagrama_casos_de_uso)
 ----
 ##### Diseño
-* [Diagrama Entidad-Relacion](Diagrama_clases)
+* [Diagrama Entidad-Relacion](Diagrama_entidad_relacion)
 ----
 ##### Construcción
 * Firma de contrato
