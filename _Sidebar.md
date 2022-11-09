@@ -5,6 +5,8 @@
 ----
 ##### Análisis
 * [Listado Casos Uso](lista_casos_uso)
+* [Requerimientos](requerimientos)
+* [Diagrama Casos de uso](Diagrama_casos_de_uso)
 ----
 ##### Diseño
 * [Diagrama de Clases](Diagrama_clases)
