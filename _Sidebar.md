@@ -12,7 +12,7 @@
 ----
 ##### Diseño
 * [Diagrama Entidad-Relacion](Diagrama_entidad_relacion)
-* [Diagrama de conceptos](Diagrama_entidad_relacion)
+* [Diagrama de conceptos](Diagrama_conceptos)
 ----
 ##### Construcción
 * Ajustar
